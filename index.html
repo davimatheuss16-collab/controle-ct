@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Controle de Mensalidade - CT KNOT ART</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      background: #000;
+      color: #fff;
+      text-align: center;
+    }
+
+    h1 {
+      margin-top: 20px;
+      color: #ff0000;
+    }
+
+    input {
+      padding: 10px;
+      width: 200px;
+      margin: 5px;
+      border-radius: 5px;
+      border: 1px solid #ff0000;
+      background: #111;
+      color: #fff;
+    }
+
+    button {
+      padding: 10px 15px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      margin: 5px;
+      font-weight: bold;
+    }
+
+    .pago {
+      background: #00c853;
+      color: white;
+    }
+
+    .nao-pago {
+      background: #d50000;
+      color: white;
+    }
+
+    .remover {
+      background: #444;
+      color: white;
+    }
+
+    .aluno {
+      background: #111;
+      margin: 10px auto;
+      padding: 15px;
+      width: 320px;
+      border-radius: 10px;
+      border: 1px solid #ff0000;
+    }
+
+    .aluno h3 {
+      color: #ff0000;
+    }
+  </style>
+</head>
+
+<body>
+<div id="login">
+  <h2>Acesso Restrito</h2>
+  <input type="password" id="senha" placeholder="Digite a senha">
+  <br>
+  <button onclick="verificarLogin()">Entrar</button>
+</div>
+
+<div id="sistema" style="display:none;">
+
+  <h1>CT KNOT ART - GESTÃO MENSALIDADES</h1>
+
+  <input type="text" id="nome" placeholder="Nome do aluno">
+  <input type="date" id="dataPagamento">
+  <input type="number" id="valor" placeholder="Valor pago (padrão 60)">
+  <br>
+
+  <button onclick="adicionarAluno()">Adicionar</button>
+
+  <h2 id="total">Total arrecadado: R$ 0,00</h2>
+
+  <div id="lista"></div>
+
+  <script src="script.js"></script>
+</div>
+</body>
+</html>
